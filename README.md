@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة docker للغة APL
 
 إدارة دوكر. كلمات عربية للغة APL تلف حزمة Python الحقيقية `docker`.
